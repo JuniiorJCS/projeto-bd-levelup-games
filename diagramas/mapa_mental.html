@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta http-equiv="X-UA-Compatible" content="ie=edge" />
+<title>Markmap</title>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+}
+html {
+  font-family: ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji',
+    'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+}
+#mindmap {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+}
+.markmap-dark {
+  background: #27272a;
+  color: white;
+}
+</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/markmap-toolbar@0.18.12/dist/style.css">
+</head>
+<body>
+<svg id="mindmap"></svg>
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script><script src="https://cdn.jsdelivr.net/npm/markmap-view@0.18.12/dist/browser/index.js"></script><script src="https://cdn.jsdelivr.net/npm/markmap-toolbar@0.18.12/dist/index.js"></script><script>(()=>{setTimeout(()=>{const{markmap:S,mm:Q}=window,$=new S.Toolbar;$.attach(Q);const I=$.render();I.setAttribute("style","position:absolute;bottom:20px;right:20px"),document.body.append(I)})})()</script><script>((l,U,M,R)=>{const N=l();window.mm=N.Markmap.create("svg#mindmap",(U||N.deriveOptions)(R),M),window.matchMedia("(prefers-color-scheme: dark)").matches&&document.documentElement.classList.add("markmap-dark")})(()=>window.markmap,null,{"content":"An&#xe1;lise DER &quot;Level Up Games&quot;","children":[{"content":"Problema N:N (Venda &lt;-&gt; Produto)","children":[{"content":"Inconsist&#xea;ncia: Viola&#xe7;&#xe3;o 1FN (campos repetidos)","children":[],"payload":{"tag":"li","lines":"3,4"}},{"content":"Inconsist&#xea;ncia: Perda de atributos (<code>quantidade</code>)","children":[],"payload":{"tag":"li","lines":"4,5"}},{"content":"Inconsist&#xea;ncia: Perda de hist&#xf3;rico (<code>preco_unitario</code>)","children":[],"payload":{"tag":"li","lines":"5,6"}},{"content":"Solu&#xe7;&#xe3;o: Entidade Associativa <code>Item_Venda</code>","children":[],"payload":{"tag":"li","lines":"6,8"}}],"payload":{"tag":"h2","lines":"2,3"}},{"content":"Problema 3FN (Depend&#xea;ncias Transitivas)","children":[{"content":"Risco: <code>categoria_nome</code> em <code>Produto</code>","children":[],"payload":{"tag":"li","lines":"9,10"}},{"content":"Solu&#xe7;&#xe3;o: Criar Tabela <code>Categoria</code>","children":[],"payload":{"tag":"li","lines":"10,11"}},{"content":"Risco: <code>cliente_nome</code> em <code>Venda</code>","children":[],"payload":{"tag":"li","lines":"11,12"}},{"content":"Solu&#xe7;&#xe3;o: Criar Tabela <code>Cliente</code>","children":[],"payload":{"tag":"li","lines":"12,13"}}],"payload":{"tag":"h2","lines":"8,9"}}],"payload":{"tag":"h1","lines":"0,1"}},null)</script>
+</body>
+</html>
